@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "display_name": {"text": "SBW LAV-150"},
+  "weight": 1,
+  "required_mods": ["superbwarfare", "sbw_airdrops"],
+  "appearance": "sbw_airdrops:military",
+  "payload": {
+    "type": "entity",
+    "entity": "superbwarfare:lav_150",
+    "width": 5,
+    "length": 10,
+    "height": 4,
+    "parachute_scale": 3,
+    "attachments": [[-1, 1.1, -1.6], [-1, 1.1, 1.6], [1, 1.1, -1.6], [1, 1.1, 1.6]],
+    "fill_energy": true,
+    "nbt": "{Locked:0b}"
+  },
+  "conditions": {"dimensions": ["minecraft:overworld"]},
+  "settings": {"min_drop_distance": 64, "max_drop_distance": 150, "allow_liquid_landing": false}
+}

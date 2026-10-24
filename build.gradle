@@ -1,0 +1,39 @@
+plugins {
+    id 'base'
+}
+
+version = mod_version
+group = 'com.prtsnote.airdrop'
+
+// Forge's lowcodefml loads this as an independent data-only mod.
+tasks.register('jar', Jar) {
+    archiveBaseName = 'sbw_airdrops'
+    destinationDirectory = layout.buildDirectory.dir('libs')
+    from('src/main/resources') {
+        filesMatching('META-INF/mods.toml') { expand mod_version: project.version }
+    }
+    from('LICENSE')
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    manifest {
+        attributes 'Implementation-Title': 'Airdrop: Superb Warfare', 'Implementation-Version': project.version
+    }
+}
+
+tasks.named('assemble') { dependsOn 'jar' }
+
+tasks.register('releaseJar', Copy) {
+    dependsOn 'jar'
+    from(tasks.named('jar').flatMap { it.archiveFile })
+    into(layout.buildDirectory.dir('release'))
+    rename { 'sbw_airdrops-forge-1.20.1.jar' }
+}
+
+tasks.register('releaseSources', Zip) {
+    archiveFileName = "sbw_airdrops-${mod_version}-sources.zip"
+    destinationDirectory = layout.buildDirectory.dir('libs')
+    from(projectDir) {
+        include 'src/**', 'gradle/**', 'gradlew', 'gradlew.bat', 'gradle.properties', 'settings.gradle', 'build.gradle'
+        include 'LICENSE', 'README.md', 'DESCRIPTION.md', 'CHANGELOG.md', '.gitignore', '.gitattributes', '.github/workflows/**', 'art/**', 'tools/**'
+    }
+}

@@ -1,0 +1,25 @@
+{
+  "source": "Original military-green canopy created for the TACZ collaboration",
+  "source_obj_sha256": "7550b2b8dc66aebbb765be3995999892f8e9f0628da9b7063c0fac825d3cea9c",
+  "texture_copied_without_modification": true,
+  "texture_sha256": "195ddc6627f9b507cec8f07dd2a96389b306c0f00f9a2ee7709f9f6e25c38045",
+  "canopy_groups": 132,
+  "triangles": 2400,
+  "vertices": 5280,
+  "normalized_bounds": [
+    [
+      -0.003094657500000042,
+      1.0030946575000002
+    ],
+    [
+      -0.0028124999999999956,
+      0.3628125
+    ],
+    [
+      -0.003094657500000042,
+      1.0030946575000002
+    ]
+  ],
+  "dynamic_cords": 12,
+  "normalization": "x=x/4+0.5; y=(y-3.5)/4; z=z/4+0.5; normals and UVs preserved"
+}

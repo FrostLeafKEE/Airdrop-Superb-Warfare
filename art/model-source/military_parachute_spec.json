@@ -1,0 +1,219 @@
+{
+  "units_per_block": 16,
+  "state": "fully deployed static",
+  "canopy_gores": 12,
+  "suspension_lines": 12,
+  "profile_radius_y": [
+    [
+      2.2,
+      79
+    ],
+    [
+      9,
+      78
+    ],
+    [
+      18,
+      75
+    ],
+    [
+      26,
+      70
+    ],
+    [
+      31,
+      64
+    ],
+    [
+      32,
+      59
+    ],
+    [
+      30,
+      56
+    ]
+  ],
+  "attachment_points": [
+    {
+      "name": "suspension_line_01",
+      "lower": [
+        13.65,
+        14.05,
+        13.4
+      ],
+      "upper": [
+        36.97777478867205,
+        56.0,
+        15.764571353075622
+      ],
+      "corner": "east_south"
+    },
+    {
+      "name": "suspension_line_02",
+      "lower": [
+        13.65,
+        14.05,
+        13.4
+      ],
+      "upper": [
+        29.213203435596427,
+        56.0,
+        29.213203435596427
+      ],
+      "corner": "east_south"
+    },
+    {
+      "name": "suspension_line_03",
+      "lower": [
+        13.65,
+        14.05,
+        13.4
+      ],
+      "upper": [
+        15.764571353075622,
+        56.0,
+        36.97777478867205
+      ],
+      "corner": "east_south"
+    },
+    {
+      "name": "suspension_line_04",
+      "lower": [
+        2.35,
+        14.05,
+        13.4
+      ],
+      "upper": [
+        0.23542864692438137,
+        56.0,
+        36.97777478867205
+      ],
+      "corner": "west_south"
+    },
+    {
+      "name": "suspension_line_05",
+      "lower": [
+        2.35,
+        14.05,
+        13.4
+      ],
+      "upper": [
+        -13.213203435596423,
+        56.0,
+        29.213203435596427
+      ],
+      "corner": "west_south"
+    },
+    {
+      "name": "suspension_line_06",
+      "lower": [
+        2.35,
+        14.05,
+        13.4
+      ],
+      "upper": [
+        -20.977774788672047,
+        56.0,
+        15.764571353075631
+      ],
+      "corner": "west_south"
+    },
+    {
+      "name": "suspension_line_07",
+      "lower": [
+        2.35,
+        14.05,
+        2.8
+      ],
+      "upper": [
+        -20.97777478867205,
+        56.0,
+        0.23542864692437604
+      ],
+      "corner": "west_north"
+    },
+    {
+      "name": "suspension_line_08",
+      "lower": [
+        2.35,
+        14.05,
+        2.8
+      ],
+      "upper": [
+        -13.213203435596437,
+        56.0,
+        -13.213203435596412
+      ],
+      "corner": "west_north"
+    },
+    {
+      "name": "suspension_line_09",
+      "lower": [
+        2.35,
+        14.05,
+        2.8
+      ],
+      "upper": [
+        0.23542864692438137,
+        56.0,
+        -20.97777478867205
+      ],
+      "corner": "west_north"
+    },
+    {
+      "name": "suspension_line_10",
+      "lower": [
+        13.65,
+        14.05,
+        2.8
+      ],
+      "upper": [
+        15.76457135307561,
+        56.0,
+        -20.977774788672054
+      ],
+      "corner": "east_north"
+    },
+    {
+      "name": "suspension_line_11",
+      "lower": [
+        13.65,
+        14.05,
+        2.8
+      ],
+      "upper": [
+        29.21320343559642,
+        56.0,
+        -13.21320343559643
+      ],
+      "corner": "east_north"
+    },
+    {
+      "name": "suspension_line_12",
+      "lower": [
+        13.65,
+        14.05,
+        2.8
+      ],
+      "upper": [
+        36.97777478867204,
+        56.0,
+        0.23542864692435295
+      ],
+      "corner": "east_north"
+    }
+  ],
+  "parachute_elements": 144,
+  "groups": {
+    "canopy": 12,
+    "reinforcement_seams": 72,
+    "vent_rim": 24,
+    "skirt_rim": 24,
+    "suspension_east_south": 3,
+    "suspension_west_south": 3,
+    "suspension_west_north": 3,
+    "suspension_east_north": 3
+  },
+  "obj_origin": "crate centre at ground level; x/z subtract 8; coordinates divided by 16",
+  "runtime": "requires entity renderer; not vanilla block JSON"
+}

@@ -1,0 +1,13 @@
+Generator: built-in imagegen
+Transparency: enabled
+Reference 1: Original military weapon-airdrop collaboration cover (style reference)
+Reference 2: Original Superb Warfare LAV-150 gameplay capture (vehicle identity reference)
+
+Use case: precise-object-edit.
+Asset type: square Minecraft mod project cover / icon, final polished raster artwork.
+Image 1 is the existing military weapon-airdrop collaboration cover: EDIT TARGET and exact reference for style, framing, lighting, olive canopy, red cubic smoke and blue halo.
+Image 2 is the actual Superb Warfare LAV-150 in-game screenshot: supporting VEHICLE IDENTITY reference only; do not copy its red-and-white canopy, gray platform, sky background, low screenshot resolution or UI.
+Create one companion cover for the independent Airdrop: Superb Warfare addon. Preserve the deployed military olive-green domed parachute from Image 1: alternating olive/dark-olive radial gores, reinforced fabric seams, small vent, chunky Minecraft block/facet geometry and clean silhouette. Keep the same polished voxel illustration style, dramatic warm highlights, square layout, vivid cubic red smoke behind the payload and soft navy-blue halo fading to true alpha transparency around the outside.
+Replace ONLY the supply crate beneath the parachute with ONE recognizable Minecraft-styled LAV-150 wheeled armored vehicle, inspired by Image 2. Show the compact angular olive-camouflage armored hull, sloped front, four large black rubber tires (two per side), small roof turret and short straight barrel, armored hatches and a few restrained metal details, all built from chunky Minecraft-like cuboids. Three-quarter front view so the front and one side are readable, with realistic consistent vehicle symmetry. No tracks, no six/eight-wheel vehicle, no modern main battle tank, no pickup, no second vehicle.
+The canopy occupies the upper half; the armored vehicle is the clear central payload in the lower half, a little wider than the original crate. Four plausible dark suspension lines attach to reinforced lifting points on the hull, avoiding the turret and barrel. Keep enough visual separation between cords and the vehicle for a small project icon. All of the canopy and all vehicle wheels/barrel fit comfortably inside the square with a small transparent margin.
+No wooden or weapon-supply crate, no rifle/cartridge emblem, no WEAPON SUPPLY wording, no TACZ wordmark, no title lettering, no real-world logos, no people, no landscape, no platform, no sky rectangle, no border, no watermark, no UI. Preserve Image 1's tasteful navy halo and vivid red blocky smoke as the series identity. True transparent background outside the halo; output one high-quality square cover.

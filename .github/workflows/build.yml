@@ -1,0 +1,32 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v6.1.0
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Build addon and source archive
+        run: ./gradlew --no-daemon build releaseJar releaseSources
+      - uses: actions/upload-artifact@v7.0.2
+        with:
+          name: sbw_airdrops-forge-1.20.1
+          path: |
+            build/release/*.jar
+            build/libs/*-sources.zip
+          if-no-files-found: error

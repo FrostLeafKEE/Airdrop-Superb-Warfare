@@ -1,0 +1,7 @@
+{
+  "format": 1,
+  "crate_model": "airdrop_supply_drops:block/airdrop_crate",
+  "parachute_model": "sbw_airdrops:entity/military_parachute",
+  "parachute_rig": "sbw_airdrops:parachute/military_rig.json",
+  "fallback": "mineral"
+}

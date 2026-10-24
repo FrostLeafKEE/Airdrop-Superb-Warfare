@@ -1,0 +1,42 @@
+modLoader="lowcodefml"
+loaderVersion="[47,)"
+license="LGPL-3.0-only"
+
+[[mods]]
+modId="sbw_airdrops"
+version="${mod_version}"
+displayName="Airdrop: Superb Warfare"
+authors="FrostLeafKEE"
+logoFile="logo.png"
+description='''
+An independent addon for Airdrop: Supply Drops and Superb Warfare.
+Delivers a pickup and LAV-150 beneath parachutes, ready for use after landing.
+'''
+
+[[dependencies.sbw_airdrops]]
+modId="forge"
+mandatory=true
+versionRange="[47.3,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.sbw_airdrops]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.sbw_airdrops]]
+modId="airdrop_supply_drops"
+mandatory=true
+versionRange="[1.0.16,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.sbw_airdrops]]
+modId="superbwarfare"
+mandatory=true
+versionRange="[0.8.9.2,)"
+ordering="AFTER"
+side="BOTH"

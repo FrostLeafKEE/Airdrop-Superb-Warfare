@@ -1,0 +1,5 @@
+{
+  "sources": [
+    {"type": "single", "resource": "sbw_airdrops:entity/military_parachute"}
+  ]
+}
