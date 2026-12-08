@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "display_name": {
+    "translate": "airdrop.sbw_airdrops.weapon_supply"
+  },
+  "weight": 1,
+  "required_mods": [
+    "superbwarfare",
+    "sbw_airdrops"
+  ],
+  "appearance": "sbw_airdrops:military",
+  "loot_table": "sbw_airdrops:airdrop/weapon_supply",
+  "conditions": {
+    "dimensions": [
+      "minecraft:overworld"
+    ]
+  },
+  "settings": {
+    "min_drop_distance": 64,
+    "max_drop_distance": 150,
+    "allow_liquid_landing": false
+  }
+}

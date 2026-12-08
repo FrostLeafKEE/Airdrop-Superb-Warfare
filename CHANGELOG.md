@@ -1,3 +1,10 @@
+## 1.0.2 — SBW Weapon Supply Crates
+
+- Added a new `sbw_airdrops:weapon_supply` delivery with a standard supply crate and the addon's military-green parachute.
+- Each crate contains one of three Superb Warfare weapons with matching ammunition. TaCZ is optional.
+- The new delivery can appear naturally, be selected by a random signal tube, or be requested with a type-specific signal tube.
+- Added English and Simplified Chinese names and separate loot tables for modpack customization.
+
 ## 1.0.1 — Military Parachute
 
 - Replaced the default red-and-white parachute for the addon's vehicles with the original military-green collaboration canopy.

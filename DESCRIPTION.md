@@ -1,13 +1,13 @@
 # Airdrop: Superb Warfare
 
-Bring vehicle deliveries to **Airdrop: Supply Drops** with this independent **Superb Warfare** addon.
+Bring vehicle and weapon deliveries to **Airdrop: Supply Drops** with this independent **Superb Warfare** addon.
 
 Watch a pickup or LAV-150 descend beneath a military-green domed parachute, with reinforced fabric sections and twelve suspension lines. Once it lands, the parachute disappears and the vehicle is ready to drive using Superb Warfare's normal controls.
 
-- Vehicle deliveries join natural airdrops and random signal tubes.
-- Type-specific signal tubes can request a pickup or LAV-150.
+- Weapon supply crates contain one Superb Warfare weapon with matching ammunition. This delivery works without TaCZ.
+- Vehicles and weapon crates join natural airdrops and random signal tubes. Each delivery can also be requested with a bound signal tube.
 - Vehicles arrive with full energy and no additional ammunition.
-- Modpacks can customize delivery weights, vehicle data, parachute size and suspension points through datapacks.
+- Modpacks can customize delivery weights, weapon crate loot, vehicle data, parachute size and suspension points through datapacks.
 - Install the addon as a normal mod JAR; no separate datapack is required.
 
 ## Requirements
@@ -17,7 +17,5 @@ Watch a pickup or LAV-150 descend beneath a military-green domed parachute, with
 - **Superb Warfare 0.8.9.2** and its normal dependencies
 
 Install the addon and its required mods on both client and server. A flat, dry, open area is needed for vehicle landings.
-
-This is a separate addon. Installing Airdrop: Supply Drops and Superb Warfare without this addon does not enable these vehicle deliveries in Air Supply 1.0.16+.
 
 If you encounter any compatibility issues, please let me know. Thanks for your feedback!

@@ -10,7 +10,7 @@ authors="FrostLeafKEE"
 logoFile="logo.png"
 description='''
 An independent addon for Airdrop: Supply Drops and Superb Warfare.
-Delivers a pickup and LAV-150 beneath parachutes, ready for use after landing.
+Delivers usable vehicles and weapon supply crates with matching ammunition.
 '''
 
 [[dependencies.sbw_airdrops]]

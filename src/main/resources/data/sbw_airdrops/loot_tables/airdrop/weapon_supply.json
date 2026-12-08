@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "sbw_airdrops:airdrop/weapon_kits/glock_17",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "sbw_airdrops:airdrop/weapon_kits/ak_47",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "sbw_airdrops:airdrop/weapon_kits/m_870",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}
